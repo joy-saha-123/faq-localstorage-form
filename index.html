@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FAQ & Query Submission Form</title>
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+
+  <div class="container">
+     
+    <!-- Form Section -->
+    <div class="form-card">
+      <h2>Ask a Question / Submit Details</h2>
+      <form id="userForm">
+        
+        <div class="form-group">
+          <label for="username">Your Name</label>
+          <input type="text" id="username" placeholder="Enter your name" required>
+        </div>
+
+        <div class="form-group">
+          <label for="email">Your Email</label>
+          <input type="email" id="email" placeholder="Enter your email" required>
+        </div>
+
+        <!-- Location এর id="location" এবং label for="location" ঠিক করা হয়েছে -->
+        <div class="form-group">
+          <label for="location">Your Location</label>
+          <input type="text" id="location" placeholder="Enter your Location" required>
+        </div>
+
+        <div class="form-group">
+          <label for="question">Your Question / Information</label>
+          <textarea id="question" rows="4" placeholder="Type your question or details here..." required></textarea>
+        </div>
+
+        <button type="submit" class="btn-submit">Submit Entry</button>
+      </form>
+    </div>
+
+    <!-- Saved FAQ / Submissions Display Section -->
+    <div class="faq-card">
+      <h2>Submitted Information / FAQs</h2>
+      <div id="faqList" class="faq-list">
+        <!-- Submissions will appear here dynamically -->
+      </div>
+      <button id="clearBtn" class="btn-clear">Clear All Saved Data</button>
+    </div>
+
+  </div>
+
+  <script src="./js/script.js"></script>
+</body>
+</html>
